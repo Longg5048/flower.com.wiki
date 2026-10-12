@@ -12,17 +12,16 @@ Tài liệu này mô tả các yêu cầu phi chức năng của hệ thống qu
 3. Hiệu năng (Performance)
 
 - Thời gian tải trang: Trang chọn hoa phải tải trong không quá 5 giây trong điều kiện vận hành và tải đã được xác định.
-- Thời gian xử lý thanh toán: Thao tác thanh toán tại máy POS phải được hệ thống xử lý trong dưới 3 giây, không tính thời gian chờ phản hồi từ ngân hàng hoặc bên cung cấp dịch vụ thanh toán.
+- Thời gian xử lý thanh toán: Thao tác thanh toán qua hình thức trực tuyến không quá 5 giây, không tính thời gian chờ phản hồi từ ngân hàng 
 - Đồng bộ tồn kho: Khi khách hàng đặt mua sản phẩm cuối cùng, số lượng tồn kho phải được cập nhật đồng bộ trên website và phần mềm quản lý cửa hàng theo thời gian thực hoặc với độ trễ không quá 10 giây.
 -Tránh bán vượt tồn kho: Hệ thống phải kiểm tra và cập nhật tồn kho an toàn khi nhiều khách hàng đặt cùng một sản phẩm gần như đồng thời.
 
 4. Tính bảo mật (Security)
 
 - Bảo mật thanh toán: Việc xử lý thông tin thẻ thanh toán thẻ tín dụng.
-- Bảo vệ mật khẩu: Mật khẩu người dùng phải được băm bằng thuật toán chuyên dụng, chẳng hạn bcrypt, với cấu hình phù hợp.
+- Bảo vệ mật khẩu: Mật khẩu người dùng phải được đặt theo nhiều ký tự như phải có chữ in hoa, chữ thường, số và ký tự đặc biệt
 - Phân quyền người dùng: Nhân viên bán hàng chỉ được xem thông tin cần thiết và tạo đơn hàng theo quyền hạn được cấp.
-- Quyền quản lý: Quản lý hoặc chủ cửa hàng mới được phép thực hiện các thao tác nhạy cảm như điều chỉnh doanh thu, áp dụng mã giảm giá lớn hoặc xem báo cáo tài chính.
-
+- Quyền quản lý: Quản lý hoặc chủ cửa hàng mới được phép thực hiện các thao tác nhạy cảm như điều chỉnh doanh thu, áp dụng mã giảm giá lớn 
 5. Khả năng bảo trì (Maintainability)
 
 - Dễ bảo trì: Mã nguồn cần được tổ chức thành các module rõ ràng, có quy ước lập trình thống nhất và tài liệu hướng dẫn.
