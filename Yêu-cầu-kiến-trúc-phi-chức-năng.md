@@ -94,7 +94,7 @@ Hệ thống gồm:
 - Các dịch vụ bên ngoài hỗ trợ thanh toán và vận chuyển.
 
 
-### 2.5. Góc nhìn kịch bản (Scenarios / Use Cases)
+### 2.5. Góc nhìn kịch bản
 
 Góc nhìn kịch bản mô tả những tình huống sử dụng tiêu biểu để kiểm tra thiết kế kiến trúc.
 
@@ -149,7 +149,7 @@ Danh sách thực thể cuối cùng sẽ được điều chỉnh theo các ch�
 
 ### 4.1. Lựa chọn kiến trúc
 
-Nhóm lựa chọn kiến trúc đa tầng 3-Tier vì hệ thống chỉ phục vụ một cửa hàng hoa. Kiến trúc này có cấu trúc đơn giản, dễ hiểu và phù hợp với khả năng triển khai, kiểm thử và bảo trì của nhóm.
+Nhóm lựa chọn kiến trúc đa tầng 3-Tier(tầng giao diện, tầng xử lý nghiệp vụ, tầng  truy cập dữ liệu) vì hệ thống chỉ phục vụ một cửa hàng hoa. Kiến trúc này có cấu trúc đơn giản, dễ hiểu và phù hợp với khả năng triển khai, kiểm thử và bảo trì của nhóm.
 
 Việc phân chia các tầng giúp nhóm có thể thay đổi giao diện hoặc bổ sung nghiệp vụ mà không phải sửa đổi toàn bộ hệ thống.
 
@@ -157,10 +157,10 @@ Việc phân chia các tầng giúp nhóm có thể thay đổi giao diện ho�
 
 Công nghệ cụ thể được lựa chọn dựa trên yêu cầu dự án và kiến thức của nhóm. Các phương án tham khảo gồm:
 
-- **Frontend:** HTML, CSS, JavaScript hoặc React để xây dựng giao diện website.
+- **Frontend:** HTML, CSS, JavaScript để xây dựng giao diện website.
 - **Backend:** PHP hoặc Node.js để xử lý nghiệp vụ.
-- **Database:** MySQL hoặc PostgreSQL để lưu trữ dữ liệu.
-- **API:** REST API để kết nối giao diện với máy chủ và tích hợp các dịch vụ bên ngoài.
+- **Database:** MySQL để lưu trữ dữ liệu.
+
 
 
 ### 4.3. Các rủi ro và biện pháp xử lý
@@ -170,4 +170,3 @@ Công nghệ cụ thể được lựa chọn dựa trên yêu cầu dự án v�
 - **Bán vượt tồn kho:** Kiểm tra số lượng trước khi xác nhận đơn hàng và sử dụng giao dịch cập nhật tồn kho an toàn.
 - **Rò rỉ thông tin:** Sử dụng HTTPS, băm mật khẩu, phân quyền truy cập và ghi nhật ký thao tác quan trọng.
 - **Lỗi thanh toán:** Kiểm tra kết quả giao dịch từ cổng thanh toán trước khi cập nhật trạng thái đơn hàng.
-- **Lỗi tích hợp vận chuyển:** Kiểm tra phản hồi API và xử lý các trường hợp yêu cầu thất bại.
