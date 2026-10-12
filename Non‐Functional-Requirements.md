@@ -4,10 +4,10 @@ Tài liệu này mô tả các yêu cầu phi chức năng của hệ thống qu
 
 2. Tính sẵn sàng và độ tin cậy (Availability & Reliability)
 
--Hoạt động liên tục: Hệ thống phải hoạt động 24/7, với thời gian hoạt động (uptime) đạt tối thiểu 99,9%.
--Chịu tải cao:Hệ thống phải duy trì hoạt động ổn định trong các dịp lễ lớn như 14/2, 8/3 và 20/10, kể cả khi lượng truy cập tăng gấp 10–20 lần so với ngày thường.
--Sao lưu dữ liệu: Dữ liệu đơn hàng và doanh thu phải được tự động sao lưu định kỳ, dự kiến mỗi ngày một lần.
--Khôi phục dữ liệu: Khi xảy ra sự cố, hệ thống phải hỗ trợ khôi phục dữ liệu từ bản sao lưu nhằm hạn chế mất mát thông tin và gián đoạn hoạt động.
+- Hoạt động liên tục: Hệ thống phải hoạt động 24/7, với thời gian hoạt động (uptime) đạt tối thiểu 99,9%.
+- Chịu tải cao: Hệ thống phải duy trì hoạt động ổn định trong các dịp lễ lớn như 14/2, 8/3 và 20/10, kể cả khi lượng truy cập tăng gấp 10–20 lần so với ngày thường.
+- Sao lưu dữ liệu: Dữ liệu đơn hàng và doanh thu phải được tự động sao lưu định kỳ, dự kiến mỗi ngày một lần.
+- Khôi phục dữ liệu: Khi xảy ra sự cố, hệ thống phải hỗ trợ khôi phục dữ liệu từ bản sao lưu nhằm hạn chế mất mát thông tin và gián đoạn hoạt động.
 
 3. Hiệu năng (Performance)
 
