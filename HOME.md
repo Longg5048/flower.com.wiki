@@ -33,3 +33,6 @@
 - **Chức năng cốt lõi:** Tìm kiếm hoa, giỏ hàng, đặt hàng, thanh toán, quản lý sản phẩm, tồn kho và đơn hàng.
 - **Quản trị:** Quản lý khách hàng, khuyến mãi, hóa đơn và theo dõi doanh thu.
 - **Phạm vi hoạt động:** Phục vụ một cửa hàng hoa duy nhất, không hỗ trợ nhiều chi nhánh.
+
+**Tài liệu liên quan: **
+
