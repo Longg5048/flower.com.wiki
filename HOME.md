@@ -1,32 +1,32 @@
-**Tầm nhìn MVP (Minimum Viable Product)**
+**Tầm nhìn MVP (Minimum Viable Product)**:
 
-FlowerFlow là nền tảng kinh doanh hoa tươi trực tuyến giúp khách hàng dễ dàng tìm kiếm, lựa chọn và đặt mua hoa thông qua:
+- FlowerFlow là nền tảng kinh doanh hoa tươi trực tuyến giúp khách hàng dễ dàng tìm kiếm, lựa chọn và đặt mua hoa thông qua:
 
-Danh mục sản phẩm với chức năng tìm kiếm, lọc và sắp xếp hoa.
+- Danh mục sản phẩm với chức năng tìm kiếm, lọc và sắp xếp hoa.
 
-Trang chi tiết sản phẩm hiển thị hình ảnh, giá bán và số lượng tồn kho.
+- Trang chi tiết sản phẩm hiển thị hình ảnh, giá bán và số lượng tồn kho.
 
-Giỏ hàng, danh sách yêu thích và chương trình khuyến mãi.
+- Giỏ hàng, danh sách yêu thích và chương trình khuyến mãi.
 
-Đặt hàng và thanh toán bằng COD hoặc mã QR.
+- Đặt hàng và thanh toán bằng COD hoặc mã QR.
 
-Theo dõi trạng thái đơn hàng và đánh giá sản phẩm.
+- Theo dõi trạng thái đơn hàng và đánh giá sản phẩm.
 
-Trang quản trị hỗ trợ quản lý sản phẩm, tồn kho, đơn hàng, khách hàng và doanh thu.
+- Trang quản trị hỗ trợ quản lý sản phẩm, tồn kho, đơn hàng, khách hàng và doanh thu.
 
-**Mục tiêu chính**
+**Mục tiêu chính**:
 
-Mang đến trải nghiệm mua hoa trực tuyến nhanh chóng và thuận tiện.
+- Mang đến trải nghiệm mua hoa trực tuyến nhanh chóng và thuận tiện.
 
-Hỗ trợ cửa hàng quản lý sản phẩm, tồn kho và đơn hàng hiệu quả.
+- Hỗ trợ cửa hàng quản lý sản phẩm, tồn kho và đơn hàng hiệu quả.
 
-Đảm bảo tính chính xác trong xử lý đơn hàng và thanh toán.
+- Đảm bảo tính chính xác trong xử lý đơn hàng và thanh toán.
 
-Giảm thiểu thao tác thủ công, nâng cao hiệu quả hoạt động kinh doanh.
+- Giảm thiểu thao tác thủ công, nâng cao hiệu quả hoạt động kinh doanh.
 
-Xây dựng nền tảng có khả năng mở rộng và phát triển trong tương lai.
+- Xây dựng nền tảng có khả năng mở rộng và phát triển trong tương lai.
 
-**# Phạm vi MVP**
+** Phạm vi **:
 
 - **Người dùng:** Khách hàng mua hoa, nhân viên quản lý và chủ cửa hàng.
 - **Nền tảng:** Website kinh doanh hoa tươi trực tuyến kết hợp hệ thống quản lý cửa hàng.
