@@ -38,6 +38,10 @@
 **Tài liệu liên quan** :
 
 Non‐Functional Requirements
+***
+
 
 Software Architecture Document
+***
+
 
