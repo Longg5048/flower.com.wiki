@@ -35,13 +35,11 @@
 - **Quản trị:** Quản lý khách hàng, khuyến mãi, hóa đơn và theo dõi doanh thu.
 - **Phạm vi hoạt động:** Phục vụ một cửa hàng hoa duy nhất, không hỗ trợ nhiều chi nhánh.
 
-**Tài liệu liên quan** :
 
-[Non‐Functional Requirements](Non‐Functional Requirements)
-***
+**## Tài liệu liên quan**:
 
+- [Non-Functional Requirements](Non-Functional-Requirements)
 
-[Software Architecture Document](Software Architecture Document)
-***
+- [Software Architecture Document](Software-Architecture-Document)
 
 
