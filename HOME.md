@@ -26,7 +26,7 @@
 
 - Xây dựng nền tảng có khả năng mở rộng và phát triển trong tương lai.
 
-** Phạm vi **:
+**Phạm vi:**
 
 - **Người dùng:** Khách hàng mua hoa, nhân viên quản lý và chủ cửa hàng.
 - **Nền tảng:** Website kinh doanh hoa tươi trực tuyến kết hợp hệ thống quản lý cửa hàng.
