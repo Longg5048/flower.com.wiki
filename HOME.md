@@ -42,4 +42,4 @@
 
 - [Software Architecture Document](Software-Architecture-Document)
 
-- [FUNCTIONAL REQUIREMENTS](FUNCTIONAL-REQUIREMENTS)
+- [Functional Requirements](Funtional-Requirements)
