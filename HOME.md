@@ -1,6 +1,6 @@
-**Tầm nhìn MVP (Minimum Viable Product)**:
+**Tầm nhìn sản phẩm**:
 
-- FlowerFlow là nền tảng kinh doanh hoa tươi trực tuyến giúp khách hàng dễ dàng tìm kiếm, lựa chọn và đặt mua hoa thông qua:
+ FlowerFlow là nền tảng kinh doanh hoa tươi trực tuyến giúp khách hàng dễ dàng tìm kiếm, lựa chọn và đặt mua hoa thông qua:
 
 - Danh mục sản phẩm với chức năng tìm kiếm, lọc và sắp xếp hoa.
 
