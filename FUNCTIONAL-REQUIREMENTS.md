@@ -32,7 +32,7 @@
 
 - Liên hệ: Hỗ trợ khách hàng liên hệ cửa hàng thông qua Facebook và Zalo.
 
-**Chức năng quản trị cửa hàng**
+**Chức năng quản trị cửa hàng**:
 
 - Quản lý sản phẩm: Thêm, sửa, xóa sản phẩm và cập nhật số lượng tồn kho.
 
