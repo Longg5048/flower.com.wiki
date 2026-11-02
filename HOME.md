@@ -37,11 +37,11 @@
 
 **Tài liệu liên quan** :
 
-Non‐Functional Requirements
+[Non‐Functional Requirements](Non‐Functional Requirements)
 ***
 
 
-Software Architecture Document
+[Software Architecture Document](Software Architecture Document)
 ***
 
 
