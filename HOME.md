@@ -36,7 +36,7 @@
 - **Phạm vi hoạt động:** Phục vụ một cửa hàng hoa duy nhất, không hỗ trợ nhiều chi nhánh.
 
 
-**## Tài liệu liên quan**:
+** Tài liệu liên quan**:
 
 - [Non-Functional Requirements](Non-Functional-Requirements)
 
