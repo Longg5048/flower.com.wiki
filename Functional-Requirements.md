@@ -14,7 +14,7 @@
 
 - Giỏ hàng: Thêm, xóa, thay đổi số lượng sản phẩm trong giỏ hàng.
 
-- Danh sách yêu thích: Lưu và quản lý những sản phẩm khách hàng quan tâm.hoa theo tên, danh mục, mức giá và sắp xếp sản phẩm.
+- Danh sách yêu thích: Lưu và quản lý những sản phẩm khách hàng quan tâm: tên hoa, danh mục và mức giá. 
 
 - Chi tiết sản phẩm: Xem hình ảnh, mô tả, giá, số lượng và sản phẩm liên quan.
 
