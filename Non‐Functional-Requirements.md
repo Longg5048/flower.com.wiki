@@ -13,7 +13,7 @@
 Mỗi yêu cầu có cột **Hiện trạng** cho biết hệ thống hiện tại đã đáp ứng tới đâu:
 ✅ Đạt · ⚠️ Đạt một phần · ❌ Chưa đạt
 
-## 🟢 Sẵn sàng và tin cậy
+##  Sẵn sàng và tin cậy
 
 | Mã | Yêu cầu | Chỉ tiêu | Hiện trạng |
 | --- | --- | --- | --- |
