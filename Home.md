@@ -1,13 +1,132 @@
-<html>
-<body>
-<!--StartFragment--><h1 id="user-content-flowerflow" class="epitaxy-document-heading" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.04); margin: 0px; padding: 0px; outline-color: rgb(81, 156, 237); scrollbar-width: thin; app-region: initial; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; font-size: 1.75em; font-weight: 500; padding-inline: 0px; --cds-font-axis-wght: &quot;wght&quot; 500,; font-variation-settings: &quot;wght&quot; 460; font-family: ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;PingFang SC&quot;, &quot;PingFang TC&quot;, &quot;Hiragino Sans&quot;, &quot;Apple SD Gothic Neo&quot;, sans-serif; margin-block: 0px; --_prose-h-space: 3; line-height: 1.15; min-width: 0px; text-rendering: optimizelegibility; text-wrap: balance; letter-spacing: -0.012em; unicode-bidi: plaintext; color: rgba(255, 255, 255, 0.93); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space-collapse: collapse; background-color: rgb(25, 25, 25); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">🌸 FlowerFlow</h1><p style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.04); margin: 0px; padding: 0px; outline-color: rgb(81, 156, 237); scrollbar-width: thin; app-region: initial; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; margin-block: 10.005px 0px; padding-inline: 0px; min-width: 0px; text-rendering: optimizelegibility; text-wrap: pretty; unicode-bidi: plaintext; color: rgba(255, 255, 255, 0.93); font-family: ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;PingFang SC&quot;, &quot;PingFang TC&quot;, &quot;Hiragino Sans&quot;, &quot;Apple SD Gothic Neo&quot;, sans-serif; font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space-collapse: collapse; background-color: rgb(25, 25, 25); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><strong style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.04); margin: 0px; padding: 0px; outline-color: rgb(81, 156, 237); scrollbar-width: thin; app-region: initial; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; font-weight: 600; --cds-font-axis-wght: &quot;wght&quot; 560,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 560; margin-block-start: 0px; text-rendering: optimizelegibility;">Website bán hoa tươi trực tuyến kèm hệ thống quản lý cửa hàng</strong></p><p style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.04); margin: 0px; padding: 0px; outline-color: rgb(81, 156, 237); scrollbar-width: thin; app-region: initial; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; margin-block: 15px 0px; padding-inline: 0px; min-width: 0px; text-rendering: optimizelegibility; text-wrap: pretty; unicode-bidi: plaintext; color: rgba(255, 255, 255, 0.93); font-family: ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;PingFang SC&quot;, &quot;PingFang TC&quot;, &quot;Hiragino Sans&quot;, &quot;Apple SD Gothic Neo&quot;, sans-serif; font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space-collapse: collapse; background-color: rgb(25, 25, 25); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span class="epitaxy-document-image-chip" data-not-prose="" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.04); margin: 0px; padding: 0px; outline-color: rgb(81, 156, 237); scrollbar-width: thin; app-region: initial; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; text-rendering: optimizelegibility; vertical-align: middle; max-width: 100%; display: inline-flex;"><span tabindex="-1" data-cds-disabled-reason-wrapper="" class="inline-flex rounded-[calc(var(--cds-radius)+var(--cds-button-radius-add,0px))] outline-none focus-visible:outline-hidden [&amp;[data-initial-focus]:focus]:outline-hidden transition-shadow duration-fast focus-visible:shadow-focus [&amp;[data-initial-focus]:focus]:shadow-focus" id="_r_c8f_" data-trigger-disabled="" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.04); margin: 0px; padding: 0px; outline-color: rgb(81, 156, 237); scrollbar-width: thin; app-region: initial; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; display: inline-flex; border-radius: 8px; transition-property: box-shadow; transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); transition-duration: 0.06s; --tw-duration: 60ms; --tw-outline-style: none; outline-style: none; text-rendering: optimizelegibility;"></span></span><span> </span><span class="epitaxy-document-image-chip" data-not-prose="" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.04); margin: 0px; padding: 0px; outline-color: rgb(81, 156, 237); scrollbar-width: thin; app-region: initial; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; text-rendering: optimizelegibility; vertical-align: middle; max-width: 100%; display: inline-flex;"><span tabindex="-1" data-cds-disabled-reason-wrapper="" class="inline-flex rounded-[calc(var(--cds-radius)+var(--cds-button-radius-add,0px))] outline-none focus-visible:outline-hidden [&amp;[data-initial-focus]:focus]:outline-hidden transition-shadow duration-fast focus-visible:shadow-focus [&amp;[data-initial-focus]:focus]:shadow-focus" id="_r_c8k_" data-trigger-disabled="" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.04); margin: 0px; padding: 0px; outline-color: rgb(81, 156, 237); scrollbar-width: thin; app-region: initial; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; display: inline-flex; border-radius: 8px; transition-property: box-shadow; transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); transition-duration: 0.06s; --tw-duration: 60ms; --tw-outline-style: none; outline-style: none; text-rendering: optimizelegibility;"></span></span><span> </span><span class="epitaxy-document-image-chip" data-not-prose="" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.04); margin: 0px; padding: 0px; outline-color: rgb(81, 156, 237); scrollbar-width: thin; app-region: initial; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; text-rendering: optimizelegibility; vertical-align: middle; max-width: 100%; display: inline-flex;"><span tabindex="-1" data-cds-disabled-reason-wrapper="" class="inline-flex rounded-[calc(var(--cds-radius)+var(--cds-button-radius-add,0px))] outline-none focus-visible:outline-hidden [&amp;[data-initial-focus]:focus]:outline-hidden transition-shadow duration-fast focus-visible:shadow-focus [&amp;[data-initial-focus]:focus]:shadow-focus" id="_r_c8p_" data-trigger-disabled="" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.04); margin: 0px; padding: 0px; outline-color: rgb(81, 156, 237); scrollbar-width: thin; app-region: initial; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; display: inline-flex; border-radius: 8px; transition-property: box-shadow; transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); transition-duration: 0.06s; --tw-duration: 60ms; --tw-outline-style: none; outline-style: none; text-rendering: optimizelegibility;"></span></span><span> </span><span class="epitaxy-document-image-chip" data-not-prose="" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.04); margin: 0px; padding: 0px; outline-color: rgb(81, 156, 237); scrollbar-width: thin; app-region: initial; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; text-rendering: optimizelegibility; vertical-align: middle; max-width: 100%; display: inline-flex;"><span tabindex="-1" data-cds-disabled-reason-wrapper="" class="inline-flex rounded-[calc(var(--cds-radius)+var(--cds-button-radius-add,0px))] outline-none focus-visible:outline-hidden [&amp;[data-initial-focus]:focus]:outline-hidden transition-shadow duration-fast focus-visible:shadow-focus [&amp;[data-initial-focus]:focus]:shadow-focus" id="_r_c8u_" data-trigger-disabled="" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.04); margin: 0px; padding: 0px; outline-color: rgb(81, 156, 237); scrollbar-width: thin; app-region: initial; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; display: inline-flex; border-radius: 8px; transition-property: box-shadow; transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); transition-duration: 0.06s; --tw-duration: 60ms; --tw-outline-style: none; outline-style: none; text-rendering: optimizelegibility;"></span></span></p><p style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.04); margin: 0px; padding: 0px; outline-color: rgb(81, 156, 237); scrollbar-width: thin; app-region: initial; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; margin-block: 15px 0px; padding-inline: 0px; min-width: 0px; text-rendering: optimizelegibility; text-wrap: pretty; unicode-bidi: plaintext; color: rgba(255, 255, 255, 0.93); font-family: ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;PingFang SC&quot;, &quot;PingFang TC&quot;, &quot;Hiragino Sans&quot;, &quot;Apple SD Gothic Neo&quot;, sans-serif; font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space-collapse: collapse; background-color: rgb(25, 25, 25); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span role="button" tabindex="0" class="aria-busy:cursor-progress aria-busy:opacity-60 inline box-decoration-clone prose-link focus-visible:outline-hidden hide-focus-ring focus-visible:shadow-focus rounded-[3px]" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.04); margin: 0px; padding: 0px; outline-color: rgb(81, 156, 237); scrollbar-width: thin; app-region: no-drag; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; cursor: default; color: rgb(106, 171, 241); --_text-link-line: color-mix(in srgb, currentColor 40%, color-mix(in srgb, transparent 41.67%, transparent)); transition-property: color, text-decoration-color, box-shadow; transition-duration: 0.06s; transition-timing-function: cubic-bezier(0.165, 0.84, 0.44, 1); text-underline-offset: 3px; text-decoration-line: underline; text-decoration-color: color(srgb 0.415686 0.670588 0.945098 / 0.4); border-radius: 3px; margin-block-start: 0px; display: inline; -webkit-box-decoration-break: clone; box-decoration-break: clone; text-rendering: optimizelegibility; --cds-font-weight-header: calc(540 - 20);">Yêu cầu chức năng</span><span> </span>·<span> </span><span role="button" tabindex="0" class="aria-busy:cursor-progress aria-busy:opacity-60 inline box-decoration-clone prose-link focus-visible:outline-hidden hide-focus-ring focus-visible:shadow-focus rounded-[3px]" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.04); margin: 0px; padding: 0px; outline-color: rgb(81, 156, 237); scrollbar-width: thin; app-region: no-drag; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; cursor: default; color: rgb(106, 171, 241); --_text-link-line: color-mix(in srgb, currentColor 40%, color-mix(in srgb, transparent 41.67%, transparent)); transition-property: color, text-decoration-color, box-shadow; transition-duration: 0.06s; transition-timing-function: cubic-bezier(0.165, 0.84, 0.44, 1); text-underline-offset: 3px; text-decoration-line: underline; text-decoration-color: color(srgb 0.415686 0.670588 0.945098 / 0.4); border-radius: 3px; display: inline; -webkit-box-decoration-break: clone; box-decoration-break: clone; text-rendering: optimizelegibility; --cds-font-weight-header: calc(540 - 20);">Yêu cầu phi chức năng</span><span> </span>·<span> </span><span role="button" tabindex="0" class="aria-busy:cursor-progress aria-busy:opacity-60 inline box-decoration-clone prose-link focus-visible:outline-hidden hide-focus-ring focus-visible:shadow-focus rounded-[3px]" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.04); margin: 0px; padding: 0px; outline-color: rgb(81, 156, 237); scrollbar-width: thin; app-region: no-drag; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; cursor: default; color: rgb(106, 171, 241); --_text-link-line: color-mix(in srgb, currentColor 40%, color-mix(in srgb, transparent 41.67%, transparent)); transition-property: color, text-decoration-color, box-shadow; transition-duration: 0.06s; transition-timing-function: cubic-bezier(0.165, 0.84, 0.44, 1); text-underline-offset: 3px; text-decoration-line: underline; text-decoration-color: color(srgb 0.415686 0.670588 0.945098 / 0.4); border-radius: 3px; display: inline; -webkit-box-decoration-break: clone; box-decoration-break: clone; text-rendering: optimizelegibility; --cds-font-weight-header: calc(540 - 20);">Kiến trúc phần mềm</span></p><hr style="box-sizing: border-box; border: 0px; margin: 0px; padding: 0px; outline-color: rgb(81, 156, 237); scrollbar-width: thin; app-region: initial; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; height: 0px; color: inherit; border-block-start: 0.8px solid rgba(255, 255, 255, 0.04); margin-block: 2.75em; margin-inline: 0px; min-width: 0px; text-rendering: optimizelegibility; --cds-text-muted: #878787; font-family: ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;PingFang SC&quot;, &quot;PingFang TC&quot;, &quot;Hiragino Sans&quot;, &quot;Apple SD Gothic Neo&quot;, sans-serif; font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(25, 25, 25); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h2 id="user-content-tầm-nhìn-sản-phẩm" class="epitaxy-document-heading" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.04); margin: 0px; padding: 0px; outline-color: rgb(81, 156, 237); scrollbar-width: thin; app-region: initial; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; font-size: 1.35em; font-weight: 500; padding-inline: 0px; --cds-font-axis-wght: &quot;wght&quot; 500,; font-variation-settings: &quot;wght&quot; 460; font-family: ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;PingFang SC&quot;, &quot;PingFang TC&quot;, &quot;Hiragino Sans&quot;, &quot;Apple SD Gothic Neo&quot;, sans-serif; margin-block: 0px; --_prose-h-space: 2.5; line-height: 1.25; min-width: 0px; text-rendering: optimizelegibility; text-wrap: balance; unicode-bidi: plaintext; color: rgba(255, 255, 255, 0.93); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space-collapse: collapse; background-color: rgb(25, 25, 25); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">📌 Tầm nhìn sản phẩm</h2><p style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.04); margin: 0px; padding: 0px; outline-color: rgb(81, 156, 237); scrollbar-width: thin; app-region: initial; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; margin-block: 10.005px 0px; padding-inline: 0px; min-width: 0px; text-rendering: optimizelegibility; text-wrap: pretty; unicode-bidi: plaintext; color: rgba(255, 255, 255, 0.93); font-family: ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;PingFang SC&quot;, &quot;PingFang TC&quot;, &quot;Hiragino Sans&quot;, &quot;Apple SD Gothic Neo&quot;, sans-serif; font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space-collapse: collapse; background-color: rgb(25, 25, 25); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">FlowerFlow giúp khách hàng<span> </span><strong style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.04); margin: 0px; padding: 0px; outline-color: rgb(81, 156, 237); scrollbar-width: thin; app-region: initial; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; font-weight: 600; --cds-font-axis-wght: &quot;wght&quot; 560,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 560; margin-block-start: 0px; text-rendering: optimizelegibility;">tìm, chọn và đặt hoa trong vài phút</strong>, đồng thời giúp chủ cửa hàng<span> </span><strong style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.04); margin: 0px; padding: 0px; outline-color: rgb(81, 156, 237); scrollbar-width: thin; app-region: initial; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; font-weight: 600; --cds-font-axis-wght: &quot;wght&quot; 560,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 560; text-rendering: optimizelegibility;">quản lý sản phẩm, tồn kho, đơn hàng và doanh thu</strong><span> </span>ở cùng một nơi.</p><div class="relative prose-scroll overflow-visible" data-figure="" style="box-sizing: border-box; border: 0px solid rgba(255, 255, 255, 0.04); margin: 0px; padding: 0px; outline-color: rgb(81, 156, 237); scrollbar-width: thin; app-region: initial; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; margin-block: 15px 0px; overflow: visible; position: relative; min-width: 0px; text-rendering: optimizelegibility; width: auto; max-width: none; margin-inline: 0px; display: flex; color: rgba(255, 255, 255, 0.93); font-family: ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;PingFang SC&quot;, &quot;PingFang TC&quot;, &quot;Hiragino Sans&quot;, &quot;Apple SD Gothic Neo&quot;, sans-serif; font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(25, 25, 25); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div dir="ltr" class="epitaxy-table-scroll rounded border [&amp;&gt;table]:rounded-none [&amp;&gt;table]:border-0" data-overflowing="" tabindex="0" role="region" aria-label="Table, scrolls sideways" style="box-sizing: border-box; border: 1px solid rgba(255, 255, 255, 0.04); margin: 0px; padding: 0px; outline-color: rgb(81, 156, 237); scrollbar-width: auto; app-region: initial; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; margin-block: 0px; border-radius: 8px; text-rendering: optimizelegibility; scrollbar-color: auto; overflow-x: auto; width: fit-content; max-width: none; flex: 0 1 auto; min-width: 0px;">
-🛍️ Khách hàng | 🧑‍💼 Nhân viên quản lý | 👑 Chủ cửa hàng
--- | -- | --
-Tìm và lọc hoa theo loài, dịp, màu, giá | Xác nhận và cập nhật trạng thái đơn | Toàn quyền nhân viên quản lý
-Tùy chọn bó hoa, thiệp, gói quà | Quản lý sản phẩm, tồn kho, danh mục | Cấp và thu hồi quyền quản lý
-Thanh toán COD, QR hoặc VNPay | Duyệt đánh giá, trả lời lời nhắn | Xuất báo cáo doanh thu ra Excel
-Theo dõi đơn, đánh giá kèm ảnh | Xác minh thanh toán QR, xem báo cáo doanh thu |  
+<div align="center">
 
-</div></div><!--EndFragment-->
-</body>
-</html>
+# 🌸 FlowerFlow
+
+**Website bán hoa tươi trực tuyến kèm hệ thống quản lý cửa hàng**
+
+![Vercel](https://img.shields.io/badge/Hosting-Vercel-111111?logo=vercel&logoColor=white)
+![Firebase](https://img.shields.io/badge/Dữ_liệu-Firebase-111111?logo=firebase&logoColor=white)
+![JavaScript](https://img.shields.io/badge/Code-JavaScript-111111?logo=javascript&logoColor=white)
+![Tests](https://img.shields.io/badge/Kiểm_thử-Unit_·_Emulator_·_Playwright-111111)
+
+[Yêu cầu chức năng](Functional-Requirements) · [Yêu cầu phi chức năng](Non‐Functional-Requirements) · [Kiến trúc phần mềm](Software-Architecture-Document)
+
+</div>
+
+---
+
+## 📌 Tầm nhìn sản phẩm
+
+FlowerFlow giúp khách hàng **tìm, chọn và đặt hoa trong vài phút**, đồng thời giúp chủ cửa hàng **quản lý sản phẩm, tồn kho, đơn hàng và doanh thu** ở cùng một nơi.
+
+| 🛍️ Khách hàng | 🧑‍💼 Nhân viên quản lý | 👑 Chủ cửa hàng |
+| --- | --- | --- |
+| Tìm và lọc hoa theo loài, dịp, màu, giá | Xác nhận và cập nhật trạng thái đơn | Toàn quyền nhân viên quản lý |
+| Tùy chọn bó hoa, thiệp, gói quà | Quản lý sản phẩm, tồn kho, danh mục | Cấp và thu hồi quyền quản lý |
+| Thanh toán COD, QR hoặc VNPay | Duyệt đánh giá, trả lời lời nhắn | Xuất báo cáo doanh thu ra Excel |
+| Theo dõi đơn, đánh giá kèm ảnh | Xác minh thanh toán QR, xem báo cáo doanh thu | |
+
+## 🎯 Mục tiêu chính
+
+1. **Mua hoa nhanh và thuận tiện**: từ lúc chọn hoa đến khi đặt xong chỉ qua 3 bước (giỏ hàng → thanh toán → xác nhận).
+2. **Không bán vượt tồn kho**: kho được giữ chỗ ngay khi đặt đơn và tự trả lại nếu đơn quá hạn.
+3. **Giá và thanh toán chính xác**: mọi khoản tiền đều do máy chủ tính lại, không tin số liệu từ trình duyệt.
+4. **Giảm thao tác thủ công** cho cửa hàng nhờ trang quản trị và báo cáo tự động.
+
+## 🏗️ Kiến trúc tổng quan
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#111111','primaryTextColor':'#ffffff','primaryBorderColor':'#000000','lineColor':'#111111','textColor':'#111111','secondaryColor':'#111111','tertiaryColor':'#ffffff','clusterBkg':'#f2f2f2','clusterBorder':'#111111','edgeLabelBackground':'#ffffff','actorBkg':'#111111','actorBorder':'#000000','actorTextColor':'#ffffff','actorLineColor':'#111111','signalColor':'#111111','signalTextColor':'#111111','labelBoxBkgColor':'#111111','labelTextColor':'#ffffff','sequenceNumberColor':'#ffffff','noteBkgColor':'#f2f2f2','noteTextColor':'#111111','stateBkg':'#111111','stateLabelColor':'#ffffff','transitionColor':'#111111','transitionLabelColor':'#111111','specialStateColor':'#111111','compositeBackground':'#f2f2f2'}}}%%
+flowchart TB
+    KH["Khách hàng"]
+    QL["Quản lý / Chủ cửa hàng"]
+
+    subgraph V["▲ Vercel"]
+        direction LR
+        WEB["Website<br/>HTML · CSS · JavaScript"]
+        API["API serverless<br/>đơn hàng · thanh toán · sản phẩm"]
+    end
+
+    subgraph F["Firebase"]
+        direction LR
+        AUTH["Đăng nhập<br/>Email · Google"]
+        DB[("Firestore<br/>sản phẩm · đơn · đánh giá")]
+    end
+
+    PAY["VNPay · VietQR"]
+    GH["GitHub Actions<br/>kiểm thử · sao lưu"]
+
+    KH --> WEB
+    QL --> WEB
+    WEB --> API
+    WEB --> AUTH
+    API --> DB
+    API <--> PAY
+    GH -.-> DB
+```
+
+## 🛒 Luồng mua hàng
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#111111','primaryTextColor':'#ffffff','primaryBorderColor':'#000000','lineColor':'#111111','textColor':'#111111','secondaryColor':'#111111','tertiaryColor':'#ffffff','clusterBkg':'#f2f2f2','clusterBorder':'#111111','edgeLabelBackground':'#ffffff','actorBkg':'#111111','actorBorder':'#000000','actorTextColor':'#ffffff','actorLineColor':'#111111','signalColor':'#111111','signalTextColor':'#111111','labelBoxBkgColor':'#111111','labelTextColor':'#ffffff','sequenceNumberColor':'#ffffff','noteBkgColor':'#f2f2f2','noteTextColor':'#111111','stateBkg':'#111111','stateLabelColor':'#ffffff','transitionColor':'#111111','transitionLabelColor':'#111111','specialStateColor':'#111111','compositeBackground':'#f2f2f2'}}}%%
+sequenceDiagram
+    autonumber
+    participant K as Khách hàng
+    participant W as Website
+    participant A as API đơn hàng
+    participant D as Firestore
+
+    K->>W: Chọn hoa, thêm vào giỏ
+    K->>W: Mở trang thanh toán, chọn khu vực giao
+    W->>A: Xin báo giá (quote)
+    A->>D: Đọc giá, tồn kho, ưu đãi, phí giao
+    A-->>W: Tổng tiền đã xác minh
+    K->>W: Bấm "Đặt hàng" → "Xác nhận đặt hàng"
+    W->>A: Tạo đơn (create)
+    A->>D: Kiểm tra lại + giữ chỗ tồn kho
+    A-->>W: Mã đơn hàng
+    W-->>K: Chuyển tới trang theo dõi đơn
+```
+
+## 📦 Vòng đời đơn hàng
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#111111','primaryTextColor':'#ffffff','primaryBorderColor':'#000000','lineColor':'#111111','textColor':'#111111','secondaryColor':'#111111','tertiaryColor':'#ffffff','clusterBkg':'#f2f2f2','clusterBorder':'#111111','edgeLabelBackground':'#ffffff','actorBkg':'#111111','actorBorder':'#000000','actorTextColor':'#ffffff','actorLineColor':'#111111','signalColor':'#111111','signalTextColor':'#111111','labelBoxBkgColor':'#111111','labelTextColor':'#ffffff','sequenceNumberColor':'#ffffff','noteBkgColor':'#f2f2f2','noteTextColor':'#111111','stateBkg':'#111111','stateLabelColor':'#ffffff','transitionColor':'#111111','transitionLabelColor':'#111111','specialStateColor':'#111111','compositeBackground':'#f2f2f2'}}}%%
+stateDiagram-v2
+    direction LR
+    [*] --> ChoXacNhan: Khách đặt đơn
+    ChoXacNhan: Chờ xác nhận
+    DangChuanBi: Đang chuẩn bị
+    DangGiao: Đang giao
+    DaGiao: Hoàn thành
+    DaHuy: Đã hủy
+
+    ChoXacNhan --> DangChuanBi: Cửa hàng xác nhận
+    DangChuanBi --> DangGiao: Giao cho shipper
+    DangGiao --> DaGiao: Khách nhận hoa
+    ChoXacNhan --> DaHuy: Hủy / quá hạn thanh toán
+    DangChuanBi --> DaHuy: Hủy
+    DangGiao --> DaHuy: Giao thất bại
+    DaGiao --> [*]
+    DaHuy --> [*]
+```
+
+> ⏱️ **Thời gian giữ hàng khi chưa thanh toán:** QR 30 phút · VNPay 15 phút · COD 24 giờ. Quá hạn, hàng tự trả lại kho.
+
+## 🧭 Phạm vi
+
+| Hạng mục | Nội dung |
+| --- | --- |
+| **Người dùng** | Khách mua hoa, nhân viên quản lý, chủ cửa hàng |
+| **Nền tảng** | Website (máy tính và điện thoại) + trang quản trị |
+| **Chức năng cốt lõi** | Danh mục và tìm kiếm, giỏ hàng, đặt hàng, thanh toán, theo dõi đơn, đánh giá |
+| **Quản trị** | Sản phẩm, tồn kho, danh mục, ưu đãi, khu vực giao, đơn hàng, doanh thu, người dùng |
+| **Ngoài phạm vi** | Nhiều chi nhánh, ứng dụng di động riêng, thanh toán thẻ tín dụng trực tiếp |
+
+## 📚 Tài liệu liên quan
+
+| Trang | Nội dung |
+| --- | --- |
+| 📋 [Yêu cầu chức năng](Functional-Requirements) | Danh sách chức năng cho khách hàng và quản trị |
+| ⚡ [Yêu cầu phi chức năng](Non‐Functional-Requirements) | Hiệu năng, bảo mật, sao lưu, kiểm thử |
+| 🏛️ [Kiến trúc phần mềm](Software-Architecture-Document) | Thành phần hệ thống, dữ liệu, triển khai |
