@@ -49,7 +49,7 @@
 
 > ✅ Đã có và đã kiểm thử · ⚠️ Đã có code, cần cài thêm trên GitHub để chạy (xem [Yêu cầu phi chức năng](Non‐Functional-Requirements)) · ❌ Chưa có
 
-## 💳 Thanh toán VNPay
+##  Thanh toán VNPay
 
 ![Luồng thanh toán VNPay](https://raw.githubusercontent.com/Longg5048/flower.com/main/docs/wiki/thanh-toan-vnpay.png)
 
