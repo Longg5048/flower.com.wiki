@@ -1,16 +1,16 @@
 <div align="center">
 
-# 📋 Yêu cầu chức năng
+#  Yêu cầu chức năng
 
 **Những gì FlowerFlow làm được cho khách hàng và cho cửa hàng**
 
-[🏠 Trang chủ](Home) · [⚡ Yêu cầu phi chức năng](Non‐Functional-Requirements) · [🏛️ Kiến trúc phần mềm](Software-Architecture-Document)
+[ Trang chủ](Home) · [ Yêu cầu phi chức năng](Non‐Functional-Requirements) · [ Kiến trúc phần mềm](Software-Architecture-Document)
 
 </div>
 
 ---
 
-## 🛍️ Chức năng cho khách hàng
+##  Chức năng cho khách hàng
 
 ![Chức năng cho khách hàng](https://raw.githubusercontent.com/Longg5048/flower.com/main/docs/wiki/chuc-nang-khach-hang.png)
 
@@ -29,7 +29,7 @@
 | KH‑11 | Đánh giá | Sau khi nhận hoa, chấm 1–5 sao, viết nhận xét và đăng ảnh; đánh giá hiện lên sau khi cửa hàng duyệt | ✅ |
 | KH‑12 | Liên hệ | Nút Facebook, Zalo; trang giới thiệu, câu hỏi thường gặp và các chính sách | ✅ |
 
-## 🧑‍💼 Chức năng cho quản trị
+##  Chức năng cho quản trị
 
 ![Chức năng cho quản trị](https://raw.githubusercontent.com/Longg5048/flower.com/main/docs/wiki/chuc-nang-quan-tri.png)
 
