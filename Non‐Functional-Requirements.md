@@ -1,37 +1,61 @@
-1. Giới thiệu
+<div align="center">
 
-Tài liệu này mô tả các yêu cầu phi chức năng của hệ thống quản lý cửa hàng hoa, bao gồm website đặt hoa trực tuyến, phần mềm quản lý tại cửa hàng và hệ thống hỗ trợ giao hàng. Các yêu cầu nhằm đảm bảo hệ thống hoạt động ổn định, có hiệu năng tốt, bảo mật dữ liệu và dễ dàng mở rộng trong tương lai.
+# ⚡ Yêu cầu phi chức năng
 
-2. Tính sẵn sàng và độ tin cậy (Availability & Reliability)
+**Hệ thống phải chạy ổn định, nhanh, an toàn và dễ sửa đến mức nào**
 
-- Hoạt động liên tục: Hệ thống phải hoạt động 24/7, với thời gian hoạt động (uptime) đạt tối thiểu 99,9%.
-- Chịu tải cao: Hệ thống phải duy trì hoạt động ổn định trong các dịp lễ lớn như 14/2, 8/3 và 20/10, kể cả khi lượng truy cập tăng gấp 10–20 lần so với ngày thường.
-- Sao lưu dữ liệu: Dữ liệu đơn hàng và doanh thu phải được tự động sao lưu định kỳ, dự kiến mỗi ngày một lần.
-- Khôi phục dữ liệu: Khi xảy ra sự cố, hệ thống phải hỗ trợ khôi phục dữ liệu từ bản sao lưu nhằm hạn chế mất mát thông tin và gián đoạn hoạt động.
+[🏠 Trang chủ](Home) · [📋 Yêu cầu chức năng](Functional-Requirements) · [🏛️ Kiến trúc phần mềm](Software-Architecture-Document)
 
-3. Hiệu năng (Performance)
+</div>
 
-- Thời gian tải trang: Trang chọn hoa phải tải trong không quá 5 giây trong điều kiện vận hành và tải đã được xác định.
-- Thời gian xử lý thanh toán: Thao tác thanh toán qua hình thức trực tuyến không quá 5 giây, không tính thời gian chờ phản hồi từ ngân hàng 
-- Đồng bộ tồn kho: Khi khách hàng đặt mua sản phẩm cuối cùng, số lượng tồn kho phải được cập nhật đồng bộ trên website và phần mềm quản lý cửa hàng theo thời gian thực hoặc với độ trễ không quá 10 giây.
--Tránh bán vượt tồn kho: Hệ thống phải kiểm tra và cập nhật tồn kho an toàn khi nhiều khách hàng đặt cùng một sản phẩm gần như đồng thời.
+---
 
-4. Tính bảo mật (Security)
+Mỗi yêu cầu có cột **Hiện trạng** cho biết hệ thống hiện tại đã đáp ứng tới đâu:
+✅ Đạt · ⚠️ Đạt một phần · ❌ Chưa đạt
 
-- Bảo mật thanh toán: Việc xử lý thông tin thẻ thanh toán thẻ tín dụng.
-- Bảo vệ mật khẩu: Mật khẩu người dùng phải được đặt theo nhiều ký tự như phải có chữ in hoa, chữ thường, số và ký tự đặc biệt
-- Phân quyền người dùng: Nhân viên bán hàng chỉ được xem thông tin cần thiết và tạo đơn hàng theo quyền hạn được cấp.
-- Quyền quản lý: Quản lý hoặc chủ cửa hàng mới được phép thực hiện các thao tác nhạy cảm như điều chỉnh doanh thu, áp dụng mã giảm giá lớn 
-5. Khả năng bảo trì (Maintainability)
+## 🟢 Sẵn sàng và tin cậy
 
-- Dễ bảo trì: Mã nguồn cần được tổ chức thành các module rõ ràng, có quy ước lập trình thống nhất và tài liệu hướng dẫn.
+| Mã | Yêu cầu | Chỉ tiêu | Hiện trạng |
+| --- | --- | --- | --- |
+| NF‑01 | Hoạt động liên tục | Chạy 24/7, uptime ≥ 99,9% | ⚠️ Chạy trên Vercel và Firebase; chưa có công cụ đo uptime |
+| NF‑02 | Chịu tải dịp lễ | Ổn định khi lượng truy cập tăng 10–20 lần (14/2, 8/3, 20/10) | ❌ Chưa kiểm thử tải |
+| NF‑03 | Sao lưu tự động | Sao lưu dữ liệu mỗi ngày | ⚠️ Đã có, cần chủ repo thêm 2 secret trên GitHub để bắt đầu chạy |
+| NF‑04 | Khôi phục dữ liệu | Khôi phục được từ bản sao lưu | ✅ Có lệnh khôi phục và test tự động |
 
-6. Tiêu chí kiểm thử và nghiệm thu
+![Sao lưu và khôi phục](https://raw.githubusercontent.com/Longg5048/flower.com/main/docs/wiki/sao-luu.png)
 
-- Kiểm thử khả năng hoạt động liên tục và phương án khôi phục dữ liệu.
-- Kiểm thử tải ở mức tăng 10–20 lần so với lưu lượng ngày thường.
-- Đo thời gian tải trang chọn hoa và thời gian xử lý thanh toán trong điều kiện kiểm thử đã thống nhất.
-- Kiểm thử đồng bộ tồn kho khi nhiều khách hàng đặt mua sản phẩm cuối cùng.
-- Kiểm thử quyền truy cập của nhân viên, quản lý và chủ cửa hàng.
+## 🚀 Hiệu năng
 
+| Mã | Yêu cầu | Chỉ tiêu | Hiện trạng |
+| --- | --- | --- | --- |
+| NF‑05 | Tải trang chọn hoa | ≤ 5 giây | ✅ Điểm Lighthouse trang sản phẩm ≥ 90 |
+| NF‑06 | Xử lý thanh toán | ≤ 5 giây, không tính thời gian chờ ngân hàng | ⚠️ VNPay đã tích hợp; chưa đo thời gian |
+| NF‑07 | Đồng bộ tồn kho | Website và trang quản trị cập nhật trong ≤ 10 giây | ✅ Cập nhật trực tiếp từ Firestore |
+| NF‑08 | Không bán vượt kho | An toàn khi nhiều người mua cùng lúc | ✅ Kiểm tra và trừ kho trong cùng một giao dịch; có test |
 
+## 🔒 Bảo mật
+
+| Mã | Yêu cầu | Chỉ tiêu | Hiện trạng |
+| --- | --- | --- | --- |
+| NF‑09 | Thanh toán an toàn | Không lưu thông tin thẻ; kết quả thanh toán phải xác thực được | ✅ Thẻ do VNPay xử lý; kết quả có chữ ký HMAC-SHA512 |
+| NF‑10 | Giá không bị sửa | Tiền hàng do máy chủ tính | ✅ Máy chủ tính lại giá, ưu đãi, phí giao trước khi tạo đơn |
+| NF‑11 | Mật khẩu mạnh | Có chữ hoa, chữ thường, số, ký tự đặc biệt | ❌ Hiện chỉ yêu cầu tối thiểu 6 ký tự |
+| NF‑12 | Phân quyền | Khách, quản lý, chủ cửa hàng chỉ làm được việc của mình | ✅ Kiểm tra ở máy chủ và Firestore Rules; có test |
+| NF‑13 | Thao tác nhạy cảm | Chỉ chủ cửa hàng được cấp quyền và giảm giá lớn | ⚠️ Chỉ chủ cấp quyền; nhưng quản lý vẫn tạo được ưu đãi tới 100% |
+
+## 🛠️ Bảo trì
+
+| Mã | Yêu cầu | Chỉ tiêu | Hiện trạng |
+| --- | --- | --- | --- |
+| NF‑14 | Dễ bảo trì | Code chia module, có quy ước và tài liệu | ⚠️ Có README, hướng dẫn đóng góp, CI; riêng `admin.js` còn khoảng 2.400 dòng |
+| NF‑15 | Kiểm thử tự động | Mỗi thay đổi đều chạy test | ✅ Khoảng 140 test (unit, emulator, trình duyệt) chạy trên mỗi PR |
+
+## ✅ Tiêu chí nghiệm thu
+
+| Kiểm thử | Hiện trạng |
+| --- | --- |
+| Khôi phục dữ liệu từ bản sao lưu | ✅ Test tự động trên emulator |
+| Tải tăng 10–20 lần | ❌ Chưa có |
+| Đo thời gian tải trang và thanh toán | ⚠️ Đã đo Lighthouse; chưa đo thanh toán |
+| Nhiều người cùng mua sản phẩm cuối cùng | ⚠️ Có test chống bán vượt kho; chưa test nhiều người cùng lúc |
+| Quyền của khách, quản lý, chủ cửa hàng | ✅ Có test tự động |
