@@ -1,53 +1,58 @@
-**Chức năng khách hàng:**
+<div align="center">
 
-- Đăng ký và đăng nhập: Tạo tài khoản, đăng nhập bằng email/mật khẩu hoặc Google, quên mật khẩu.
+# 📋 Yêu cầu chức năng
 
-- Xem sản phẩm: Hiển thị danh sách hoa, hình ảnh, giá bán và thông tin tồn kho.
+**Những gì FlowerFlow làm được cho khách hàng và cho cửa hàng**
 
-- Tìm kiếm và lọc: Tìm Đăng ký và đăng nhập: Tạo tài khoản, đăng nhập bằng email/mật khẩu hoặc Google, quên mật khẩu.
+[🏠 Trang chủ](Home) · [⚡ Yêu cầu phi chức năng](Non‐Functional-Requirements) · [🏛️ Kiến trúc phần mềm](Software-Architecture-Document)
 
-- Xem sản phẩm: Hiển thị danh sách hoa, hình ảnh, giá bán và thông tin tồn kho.
+</div>
 
-- Tìm kiếm và lọc: Tìm hoa theo tên, danh mục, mức giá và sắp xếp sản phẩm.
+---
 
-- Chi tiết sản phẩm: Xem hình ảnh, mô tả, giá, số lượng và sản phẩm liên quan.
+## 🛍️ Chức năng cho khách hàng
 
-- Giỏ hàng: Thêm, xóa, thay đổi số lượng sản phẩm trong giỏ hàng.
+![Chức năng cho khách hàng](https://raw.githubusercontent.com/Longg5048/flower.com/main/docs/wiki/chuc-nang-khach-hang.png)
 
-- Danh sách yêu thích: Lưu và quản lý những sản phẩm khách hàng quan tâm: tên hoa, danh mục và mức giá. 
+| Mã | Chức năng | Mô tả | Trạng thái |
+| --- | --- | --- | :---: |
+| KH‑01 | Tài khoản | Đăng ký, đăng nhập bằng email/mật khẩu hoặc Google, quên mật khẩu | ✅ |
+| KH‑02 | Danh sách hoa | Xem ảnh, tên, giá (VND, đã gồm VAT) và số lượng còn hàng | ✅ |
+| KH‑03 | Tìm kiếm và lọc | Tìm theo tên (gõ không dấu hoặc tiếng Anh như "rose" vẫn ra), lọc theo loài, giá, màu, dịp tặng; sắp xếp theo giá hoặc bán chạy. Bộ lọc được giữ khi tải lại trang | ✅ |
+| KH‑04 | Chi tiết sản phẩm | Ảnh, mô tả, đánh giá đã duyệt và sản phẩm liên quan | ✅ |
+| KH‑05 | Tùy chọn bó hoa | Chọn kích cỡ, màu hoa và lời nhắn trên thiệp | ✅ |
+| KH‑06 | Giỏ hàng | Thêm, bớt, xóa; không vượt quá tồn kho và tối đa 50 bó mỗi loại. Mỗi tài khoản có giỏ riêng, đăng xuất không mất giỏ | ✅ |
+| KH‑07 | Yêu thích | Lưu những bó hoa muốn mua sau | ✅ |
+| KH‑08 | Đặt hàng | Nhập người nhận, khu vực giao (tỉnh, quận), ngày và khung giờ giao, lời chúc, gói quà, ghi chú. Đơn giao trong ngày phải đặt trước 15:00. Ưu đãi tốt nhất được tự áp dụng | ✅ |
+| KH‑09 | Thanh toán | Trả tiền khi nhận hàng (COD) hoặc thanh toán online qua VNPay | ✅ |
+| KH‑10 | Theo dõi đơn | Tra đơn bằng mã đơn và số điện thoại; xem 4 bước: Chờ xác nhận → Đang chuẩn bị → Đang giao → Hoàn thành. Khách đã đăng nhập xem được mọi đơn của mình | ✅ |
+| KH‑11 | Đánh giá | Sau khi nhận hoa, chấm 1–5 sao, viết nhận xét và đăng ảnh; đánh giá hiện lên sau khi cửa hàng duyệt | ✅ |
+| KH‑12 | Liên hệ | Nút Facebook, Zalo; trang giới thiệu, câu hỏi thường gặp và các chính sách | ✅ |
 
-- Chi tiết sản phẩm: Xem hình ảnh, mô tả, giá, số lượng và sản phẩm liên quan.
+## 🧑‍💼 Chức năng cho quản trị
 
-- Giỏ hàng: Thêm, xóa, thay đổi số lượng sản phẩm trong giỏ hàng.
+![Chức năng cho quản trị](https://raw.githubusercontent.com/Longg5048/flower.com/main/docs/wiki/chuc-nang-quan-tri.png)
 
-- Danh sách yêu thích: Lưu và quản lý những sản phẩm khách hàng quan tâm.
+| Mã | Chức năng | Mô tả | Trạng thái |
+| --- | --- | --- | :---: |
+| QT‑01 | Sản phẩm | Thêm, sửa, ẩn, xóa sản phẩm; cập nhật ảnh và tồn kho. Dữ liệu sai được báo ngay trên form | ✅ |
+| QT‑02 | Danh mục | Thêm, sửa các loại hoa và dịp tặng | ✅ |
+| QT‑03 | Ưu đãi | Tạo chương trình giảm giá theo phần trăm cho từng sản phẩm | ✅ |
+| QT‑04 | Khu vực giao | Cài đặt tỉnh, quận được giao và phí giao từng nơi | ✅ |
+| QT‑05 | Đơn hàng | Xác nhận, chuyển trạng thái, hủy đơn; hủy thì hàng tự trả về kho | ✅ |
+| QT‑06 | Thanh toán | Xem đơn trả bằng gì (COD hay VNPay) và đã trả tiền chưa | ✅ |
+| QT‑07 | Báo cáo | Doanh thu theo ngày, tháng hoặc khoảng ngày tùy chọn; tồn kho; xuất ra Excel | ✅ |
+| QT‑08 | Đánh giá | Duyệt, ẩn và trả lời đánh giá của khách | ✅ |
+| QT‑09 | Lời nhắn | Xem và trả lời lời nhắn khách gửi kèm đơn | ✅ |
+| QT‑10 | Người dùng | Quản lý xem danh sách tài khoản; chủ cửa hàng cấp hoặc thu hồi quyền quản lý | ✅ |
+| QT‑11 | Sao lưu | Tự sao lưu dữ liệu mỗi ngày và khôi phục khi có sự cố | ⚠️ |
 
-- Đặt hàng: Nhập thông tin nhận hàng, lựa chọn sản phẩm và xác nhận đơn hàng.
+> ✅ Đã có và đã kiểm thử · ⚠️ Đã có code, cần cài thêm trên GitHub để chạy (xem [Yêu cầu phi chức năng](Non‐Functional-Requirements)) · ❌ Chưa có
 
-- Thanh toán: Hỗ trợ thanh toán khi nhận hàng (COD) và chuyển khoản bằng mã QR VietQR.
+## 💳 Thanh toán VNPay
 
-- Theo dõi đơn hàng: Tra cứu đơn hàng bằng mã đơn và số điện thoại.
+![Luồng thanh toán VNPay](https://raw.githubusercontent.com/Longg5048/flower.com/main/docs/wiki/thanh-toan-vnpay.png)
 
-- Đánh giá sản phẩm: Cho phép khách hàng đã đăng nhập đánh giá sản phẩm từ 1–5 sao.
-
-- Liên hệ: Hỗ trợ khách hàng liên hệ cửa hàng thông qua Facebook và Zalo.
-
-**Chức năng quản trị cửa hàng**:
-
-- Quản lý sản phẩm: Thêm, sửa, xóa sản phẩm và cập nhật số lượng tồn kho.
-
-- Quản lý danh mục: Thêm, chỉnh sửa và quản lý các danh mục hoa.
-
-- Quản lý khuyến mãi: Tạo và quản lý chương trình ưu đãi cho sản phẩm.
-
-- Quản lý đơn hàng: Xem danh sách đơn hàng, xác nhận và cập nhật trạng thái đơn hàng.
-
-- Xác minh thanh toán: Kiểm tra giao dịch QR và xác nhận đã nhận tiền.
-
-- Quản lý doanh thu: Theo dõi doanh thu theo ngày, tháng, toàn thời gian hoặc khoảng ngày tùy chọn.
-
-- Quản lý đánh giá: Trả lời, hoàn thành hoặc xóa đánh giá của khách hàng.
-
-- Quản lý lời nhắn: Xem và xử lý lời nhắn khách hàng gửi kèm đơn hàng.
-
-- Quản lý người dùng: Xem danh sách tài khoản và phương thức đăng nhập.
+- Số tiền do máy chủ tính, khách không sửa được.
+- Đơn chỉ được coi là **đã thanh toán** khi VNPay gửi kết quả có chữ ký hợp lệ về máy chủ.
+- Muốn chạy thật, cửa hàng cần đăng ký tài khoản VNPay và cài mã vào Vercel.
