@@ -35,81 +35,15 @@ FlowerFlow giúp khách hàng **tìm, chọn và đặt hoa trong vài phút**, 
 
 ## 🏗️ Kiến trúc tổng quan
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#111111','primaryTextColor':'#ffffff','primaryBorderColor':'#000000','lineColor':'#111111','textColor':'#111111','secondaryColor':'#111111','tertiaryColor':'#ffffff','clusterBkg':'#f2f2f2','clusterBorder':'#111111','edgeLabelBackground':'#ffffff','actorBkg':'#111111','actorBorder':'#000000','actorTextColor':'#ffffff','actorLineColor':'#111111','signalColor':'#111111','signalTextColor':'#111111','labelBoxBkgColor':'#111111','labelTextColor':'#ffffff','sequenceNumberColor':'#ffffff','noteBkgColor':'#f2f2f2','noteTextColor':'#111111','stateBkg':'#111111','stateLabelColor':'#ffffff','transitionColor':'#111111','transitionLabelColor':'#111111','specialStateColor':'#111111','compositeBackground':'#f2f2f2'}}}%%
-flowchart TB
-    KH["Khách hàng"]
-    QL["Quản lý / Chủ cửa hàng"]
-
-    subgraph V["▲ Vercel"]
-        direction LR
-        WEB["Website<br/>HTML · CSS · JavaScript"]
-        API["API serverless<br/>đơn hàng · thanh toán · sản phẩm"]
-    end
-
-    subgraph F["Firebase"]
-        direction LR
-        AUTH["Đăng nhập<br/>Email · Google"]
-        DB[("Firestore<br/>sản phẩm · đơn · đánh giá")]
-    end
-
-    PAY["VNPay · VietQR"]
-    GH["GitHub Actions<br/>kiểm thử · sao lưu"]
-
-    KH --> WEB
-    QL --> WEB
-    WEB --> API
-    WEB --> AUTH
-    API --> DB
-    API <--> PAY
-    GH -.-> DB
-```
+![Kiến trúc tổng quan](https://raw.githubusercontent.com/Longg5048/flower.com/main/docs/wiki/kien-truc.png)
 
 ## 🛒 Luồng mua hàng
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#111111','primaryTextColor':'#ffffff','primaryBorderColor':'#000000','lineColor':'#111111','textColor':'#111111','secondaryColor':'#111111','tertiaryColor':'#ffffff','clusterBkg':'#f2f2f2','clusterBorder':'#111111','edgeLabelBackground':'#ffffff','actorBkg':'#111111','actorBorder':'#000000','actorTextColor':'#ffffff','actorLineColor':'#111111','signalColor':'#111111','signalTextColor':'#111111','labelBoxBkgColor':'#111111','labelTextColor':'#ffffff','sequenceNumberColor':'#ffffff','noteBkgColor':'#f2f2f2','noteTextColor':'#111111','stateBkg':'#111111','stateLabelColor':'#ffffff','transitionColor':'#111111','transitionLabelColor':'#111111','specialStateColor':'#111111','compositeBackground':'#f2f2f2'}}}%%
-sequenceDiagram
-    autonumber
-    participant K as Khách hàng
-    participant W as Website
-    participant A as API đơn hàng
-    participant D as Firestore
-
-    K->>W: Chọn hoa, thêm vào giỏ
-    K->>W: Mở trang thanh toán, chọn khu vực giao
-    W->>A: Xin báo giá (quote)
-    A->>D: Đọc giá, tồn kho, ưu đãi, phí giao
-    A-->>W: Tổng tiền đã xác minh
-    K->>W: Bấm "Đặt hàng" → "Xác nhận đặt hàng"
-    W->>A: Tạo đơn (create)
-    A->>D: Kiểm tra lại + giữ chỗ tồn kho
-    A-->>W: Mã đơn hàng
-    W-->>K: Chuyển tới trang theo dõi đơn
-```
+![Luồng mua hàng](https://raw.githubusercontent.com/Longg5048/flower.com/main/docs/wiki/luong-mua-hang.png)
 
 ## 📦 Vòng đời đơn hàng
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#111111','primaryTextColor':'#ffffff','primaryBorderColor':'#000000','lineColor':'#111111','textColor':'#111111','secondaryColor':'#111111','tertiaryColor':'#ffffff','clusterBkg':'#f2f2f2','clusterBorder':'#111111','edgeLabelBackground':'#ffffff','actorBkg':'#111111','actorBorder':'#000000','actorTextColor':'#ffffff','actorLineColor':'#111111','signalColor':'#111111','signalTextColor':'#111111','labelBoxBkgColor':'#111111','labelTextColor':'#ffffff','sequenceNumberColor':'#ffffff','noteBkgColor':'#f2f2f2','noteTextColor':'#111111','stateBkg':'#111111','stateLabelColor':'#ffffff','transitionColor':'#111111','transitionLabelColor':'#111111','specialStateColor':'#111111','compositeBackground':'#f2f2f2'}}}%%
-stateDiagram-v2
-    direction LR
-    [*] --> ChoXacNhan: Khách đặt đơn
-    ChoXacNhan: Chờ xác nhận
-    DangChuanBi: Đang chuẩn bị
-    DangGiao: Đang giao
-    DaGiao: Hoàn thành
-    DaHuy: Đã hủy
-
-    ChoXacNhan --> DangChuanBi: Cửa hàng xác nhận
-    DangChuanBi --> DangGiao: Giao cho shipper
-    DangGiao --> DaGiao: Khách nhận hoa
-    ChoXacNhan --> DaHuy: Hủy / quá hạn thanh toán
-    DangChuanBi --> DaHuy: Hủy
-    DangGiao --> DaHuy: Giao thất bại
-    DaGiao --> [*]
-    DaHuy --> [*]
-```
+![Vòng đời đơn hàng](https://raw.githubusercontent.com/Longg5048/flower.com/main/docs/wiki/vong-doi-don.png)
 
 > ⏱️ **Thời gian giữ hàng khi chưa thanh toán:** QR 30 phút · VNPay 15 phút · COD 24 giờ. Quá hạn, hàng tự trả lại kho.
 
