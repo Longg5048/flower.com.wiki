@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🏛️ Kiến trúc phần mềm
+#  Kiến trúc phần mềm
 
 **FlowerFlow được xây dựng từ những phần nào và chúng nối với nhau ra sao**
 
-[🏠 Trang chủ](Home) · [📋 Yêu cầu chức năng](Functional-Requirements) · [⚡ Yêu cầu phi chức năng](Non‐Functional-Requirements)
+[ Trang chủ](Home) · [ Yêu cầu chức năng](Functional-Requirements) · [ Yêu cầu phi chức năng](Non‐Functional-Requirements)
 
 </div>
 
