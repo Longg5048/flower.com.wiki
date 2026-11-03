@@ -15,39 +15,39 @@
 
 ---
 
-## 📌 Tầm nhìn sản phẩm
+##  Tầm nhìn sản phẩm
 
 FlowerFlow giúp khách hàng **tìm, chọn và đặt hoa trong vài phút**, đồng thời giúp chủ cửa hàng **quản lý sản phẩm, tồn kho, đơn hàng và doanh thu** ở cùng một nơi.
 
-| 🛍️ Khách hàng | 🧑‍💼 Nhân viên quản lý | 👑 Chủ cửa hàng |
+|  Khách hàng |  Nhân viên quản lý |  Chủ cửa hàng |
 | --- | --- | --- |
 | Tìm và lọc hoa theo loài, dịp, màu, giá | Xác nhận và cập nhật trạng thái đơn | Toàn quyền nhân viên quản lý |
 | Tùy chọn bó hoa, thiệp, gói quà | Quản lý sản phẩm, tồn kho, danh mục | Cấp và thu hồi quyền quản lý |
 | Thanh toán COD, QR hoặc VNPay | Duyệt đánh giá, trả lời lời nhắn | Xuất báo cáo doanh thu ra Excel |
 | Theo dõi đơn, đánh giá kèm ảnh | Xác minh thanh toán QR, xem báo cáo doanh thu | |
 
-## 🎯 Mục tiêu chính
+##  Mục tiêu chính
 
 1. **Mua hoa nhanh và thuận tiện**: từ lúc chọn hoa đến khi đặt xong chỉ qua 3 bước (giỏ hàng → thanh toán → xác nhận).
 2. **Không bán vượt tồn kho**: kho được giữ chỗ ngay khi đặt đơn và tự trả lại nếu đơn quá hạn.
 3. **Giá và thanh toán chính xác**: mọi khoản tiền đều do máy chủ tính lại, không tin số liệu từ trình duyệt.
 4. **Giảm thao tác thủ công** cho cửa hàng nhờ trang quản trị và báo cáo tự động.
 
-## 🏗️ Kiến trúc tổng quan
+##  Kiến trúc tổng quan
 
 ![Kiến trúc tổng quan](https://raw.githubusercontent.com/Longg5048/flower.com/main/docs/wiki/kien-truc.png)
 
-## 🛒 Luồng mua hàng
+##  Luồng mua hàng
 
 ![Luồng mua hàng](https://raw.githubusercontent.com/Longg5048/flower.com/main/docs/wiki/luong-mua-hang.png)
 
-## 📦 Vòng đời đơn hàng
+##  Vòng đời đơn hàng
 
 ![Vòng đời đơn hàng](https://raw.githubusercontent.com/Longg5048/flower.com/main/docs/wiki/vong-doi-don.png)
 
-> ⏱️ **Thời gian giữ hàng khi chưa thanh toán:** QR 30 phút · VNPay 15 phút · COD 24 giờ. Quá hạn, hàng tự trả lại kho.
+>  **Thời gian giữ hàng khi chưa thanh toán:** QR 30 phút · VNPay 15 phút · COD 24 giờ. Quá hạn, hàng tự trả lại kho.
 
-## 🧭 Phạm vi
+##  Phạm vi
 
 | Hạng mục | Nội dung |
 | --- | --- |
@@ -57,10 +57,10 @@ FlowerFlow giúp khách hàng **tìm, chọn và đặt hoa trong vài phút**, 
 | **Quản trị** | Sản phẩm, tồn kho, danh mục, ưu đãi, khu vực giao, đơn hàng, doanh thu, người dùng |
 | **Ngoài phạm vi** | Nhiều chi nhánh, ứng dụng di động riêng, thanh toán thẻ tín dụng trực tiếp |
 
-## 📚 Tài liệu liên quan
+##  Tài liệu liên quan
 
 | Trang | Nội dung |
 | --- | --- |
-| 📋 [Yêu cầu chức năng](Functional-Requirements) | Danh sách chức năng cho khách hàng và quản trị |
-| ⚡ [Yêu cầu phi chức năng](Non‐Functional-Requirements) | Hiệu năng, bảo mật, sao lưu, kiểm thử |
-| 🏛️ [Kiến trúc phần mềm](Software-Architecture-Document) | Thành phần hệ thống, dữ liệu, triển khai |
+|  [Yêu cầu chức năng](Functional-Requirements) | Danh sách chức năng cho khách hàng và quản trị |
+|  [Yêu cầu phi chức năng](Non‐Functional-Requirements) | Hiệu năng, bảo mật, sao lưu, kiểm thử |
+|  [Kiến trúc phần mềm](Software-Architecture-Document) | Thành phần hệ thống, dữ liệu, triển khai |
