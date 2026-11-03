@@ -1,10 +1,10 @@
 <div align="center">
 
-# ⚡ Yêu cầu phi chức năng
+#  Yêu cầu phi chức năng
 
 **Hệ thống phải chạy ổn định, nhanh, an toàn và dễ sửa đến mức nào**
 
-[🏠 Trang chủ](Home) · [📋 Yêu cầu chức năng](Functional-Requirements) · [🏛️ Kiến trúc phần mềm](Software-Architecture-Document)
+[ Trang chủ](Home) · [ Yêu cầu chức năng](Functional-Requirements) · [ Kiến trúc phần mềm](Software-Architecture-Document)
 
 </div>
 
@@ -24,7 +24,7 @@ Mỗi yêu cầu có cột **Hiện trạng** cho biết hệ thống hiện t�
 
 ![Sao lưu và khôi phục](https://raw.githubusercontent.com/Longg5048/flower.com/main/docs/wiki/sao-luu.png)
 
-## 🚀 Hiệu năng
+##  Hiệu năng
 
 | Mã | Yêu cầu | Chỉ tiêu | Hiện trạng |
 | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ Mỗi yêu cầu có cột **Hiện trạng** cho biết hệ thống hiện t�
 | NF‑07 | Đồng bộ tồn kho | Website và trang quản trị cập nhật trong ≤ 10 giây | ✅ Cập nhật trực tiếp từ Firestore |
 | NF‑08 | Không bán vượt kho | An toàn khi nhiều người mua cùng lúc | ✅ Kiểm tra và trừ kho trong cùng một giao dịch; có test |
 
-## 🔒 Bảo mật
+##  Bảo mật
 
 | Mã | Yêu cầu | Chỉ tiêu | Hiện trạng |
 | --- | --- | --- | --- |
@@ -43,14 +43,14 @@ Mỗi yêu cầu có cột **Hiện trạng** cho biết hệ thống hiện t�
 | NF‑12 | Phân quyền | Khách, quản lý, chủ cửa hàng chỉ làm được việc của mình | ✅ Kiểm tra ở máy chủ và Firestore Rules; có test |
 | NF‑13 | Thao tác nhạy cảm | Chỉ chủ cửa hàng được cấp quyền và giảm giá lớn | ⚠️ Chỉ chủ cấp quyền; nhưng quản lý vẫn tạo được ưu đãi tới 100% |
 
-## 🛠️ Bảo trì
+##  Bảo trì
 
 | Mã | Yêu cầu | Chỉ tiêu | Hiện trạng |
 | --- | --- | --- | --- |
 | NF‑14 | Dễ bảo trì | Code chia module, có quy ước và tài liệu | ⚠️ Có README, hướng dẫn đóng góp, CI; riêng `admin.js` còn khoảng 2.400 dòng |
 | NF‑15 | Kiểm thử tự động | Mỗi thay đổi đều chạy test | ✅ Khoảng 140 test (unit, emulator, trình duyệt) chạy trên mỗi PR |
 
-## ✅ Tiêu chí nghiệm thu
+##  Tiêu chí nghiệm thu
 
 | Kiểm thử | Hiện trạng |
 | --- | --- |
