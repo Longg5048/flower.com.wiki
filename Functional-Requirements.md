@@ -1,16 +1,20 @@
 <div align="center">
 
-#  Yêu cầu chức năng
+# 📋 Yêu cầu chức năng
 
 **Những gì FlowerFlow làm được cho khách hàng và cho cửa hàng**
 
-[ Trang chủ](Home) · [ Yêu cầu phi chức năng](Non‐Functional-Requirements) · [ Kiến trúc phần mềm](Software-Architecture-Document)
+[🏠 Trang chủ](Home) · [⚡ Yêu cầu phi chức năng](Non‐Functional-Requirements) · [🏛️ Kiến trúc phần mềm](Software-Architecture-Document)
 
 </div>
 
 ---
 
-##  Chức năng cho khách hàng
+Đối chiếu kiến trúc 17/11/2026: website dùng C# trên Render; các dấu ✅ dưới đây chỉ tình trạng chức năng trong code/test, không xác nhận provider production. Sandbox/IPN VNPay thật còn #160. Xem [SAD](Software-Architecture-Document) và [mốc bằng chứng mới](Traceability-Matrix).
+
+## 🛍️ Chức năng cho khách hàng
+
+Xem [ma trận truy vết KH/QT/NF](Traceability-Matrix) để đối chiếu từng yêu cầu với user story, issue, mã nguồn, test và kết quả CI. Trạng thái có chức năng không thay thế bằng chứng nghiệm thu môi trường thật.
 
 ![Chức năng cho khách hàng](https://raw.githubusercontent.com/Longg5048/flower.com/main/docs/wiki/chuc-nang-khach-hang.png)
 
@@ -29,7 +33,7 @@
 | KH‑11 | Đánh giá | Sau khi nhận hoa, chấm 1–5 sao, viết nhận xét và đăng ảnh; đánh giá hiện lên sau khi cửa hàng duyệt | ✅ |
 | KH‑12 | Liên hệ | Nút Facebook, Zalo; trang giới thiệu, câu hỏi thường gặp và các chính sách | ✅ |
 
-##  Chức năng cho quản trị
+## 🧑‍💼 Chức năng cho quản trị
 
 ![Chức năng cho quản trị](https://raw.githubusercontent.com/Longg5048/flower.com/main/docs/wiki/chuc-nang-quan-tri.png)
 
@@ -49,10 +53,11 @@
 
 > ✅ Đã có và đã kiểm thử · ⚠️ Đã có code, cần cài thêm trên GitHub để chạy (xem [Yêu cầu phi chức năng](Non‐Functional-Requirements)) · ❌ Chưa có
 
-##  Thanh toán VNPay
+## 💳 Thanh toán VNPay
 
-![Luồng thanh toán VNPay](https://raw.githubusercontent.com/Longg5048/flower.com/main/docs/wiki/thanh-toan-vnpay.png)
+Luồng tạo payment attempt → URL ký → provider → IPN → transaction được mô tả bằng
+sơ đồ sequence hiện tại trong [SAD](Software-Architecture-Document).
 
 - Số tiền do máy chủ tính, khách không sửa được.
 - Đơn chỉ được coi là **đã thanh toán** khi VNPay gửi kết quả có chữ ký hợp lệ về máy chủ.
-- Muốn chạy thật, cửa hàng cần đăng ký tài khoản VNPay và cài mã vào Vercel.
+- Muốn chạy thật, cửa hàng cần đăng ký tài khoản VNPay và cấu hình merchant secrets trên Render và xác minh callback sandbox thật (#160).

@@ -4,7 +4,8 @@
 
 **Website bán hoa tươi trực tuyến kèm hệ thống quản lý cửa hàng**
 
-![Vercel](https://img.shields.io/badge/Hosting-Vercel-111111?logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Hosting-Render-111111?logo=render&logoColor=white)
+![ASP.NET](https://img.shields.io/badge/Backend-ASP.NET_Core_10-111111)
 ![Firebase](https://img.shields.io/badge/Dữ_liệu-Firebase-111111?logo=firebase&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/Code-JavaScript-111111?logo=javascript&logoColor=white)
 ![Tests](https://img.shields.io/badge/Kiểm_thử-Unit_·_Emulator_·_Playwright-111111)
@@ -15,39 +16,75 @@
 
 ---
 
-##  Tầm nhìn sản phẩm
+## 📌 Tầm nhìn sản phẩm
 
 FlowerFlow giúp khách hàng **tìm, chọn và đặt hoa trong vài phút**, đồng thời giúp chủ cửa hàng **quản lý sản phẩm, tồn kho, đơn hàng và doanh thu** ở cùng một nơi.
 
-|  Khách hàng |  Nhân viên quản lý |  Chủ cửa hàng |
+| 🛍️ Khách hàng | 🧑‍💼 Nhân viên quản lý | 👑 Chủ cửa hàng |
 | --- | --- | --- |
 | Tìm và lọc hoa theo loài, dịp, màu, giá | Xác nhận và cập nhật trạng thái đơn | Toàn quyền nhân viên quản lý |
 | Tùy chọn bó hoa, thiệp, gói quà | Quản lý sản phẩm, tồn kho, danh mục | Cấp và thu hồi quyền quản lý |
-| Thanh toán COD, QR hoặc VNPay | Duyệt đánh giá, trả lời lời nhắn | Xuất báo cáo doanh thu ra Excel |
-| Theo dõi đơn, đánh giá kèm ảnh | Xác minh thanh toán QR, xem báo cáo doanh thu | |
+| Thanh toán COD hoặc VNPay | Duyệt đánh giá, trả lời lời nhắn | Xuất báo cáo doanh thu ra Excel |
+| Theo dõi đơn, đánh giá kèm ảnh | Theo dõi thanh toán, xem báo cáo doanh thu | |
 
-##  Mục tiêu chính
+## 🎯 Mục tiêu chính
 
 1. **Mua hoa nhanh và thuận tiện**: từ lúc chọn hoa đến khi đặt xong chỉ qua 3 bước (giỏ hàng → thanh toán → xác nhận).
 2. **Không bán vượt tồn kho**: kho được giữ chỗ ngay khi đặt đơn và tự trả lại nếu đơn quá hạn.
 3. **Giá và thanh toán chính xác**: mọi khoản tiền đều do máy chủ tính lại, không tin số liệu từ trình duyệt.
 4. **Giảm thao tác thủ công** cho cửa hàng nhờ trang quản trị và báo cáo tự động.
 
-##  Kiến trúc tổng quan
+## 🏗️ Kiến trúc tổng quan
 
-![Kiến trúc tổng quan](https://raw.githubusercontent.com/Longg5048/flower.com/main/docs/wiki/kien-truc.png)
+```mermaid
+flowchart LR
+    Browser[Frontend HTML / CSS / JS] --> Host[Render Docker: ASP.NET Core C#]
+    Browser --> Auth[Firebase Authentication]
+    Browser -->|Security Rules| DB[(Firestore)]
+    Host -->|Admin SDK và quyền API| DB
+    Host --> Auth
+    Host <--> VNPay[VNPay / IPN]
+```
 
-##  Luồng mua hàng
+Cập nhật 17/11/2026: `FlowerFlow.Api` là backend chính; Node legacy chỉ để đối chiếu, backend độc lập InMemory chưa thay production. [SAD](Software-Architecture-Document) · [Mô hình dữ liệu](Data-Model).
 
-![Luồng mua hàng](https://raw.githubusercontent.com/Longg5048/flower.com/main/docs/wiki/luong-mua-hang.png)
+## 🛒 Luồng mua hàng
 
-##  Vòng đời đơn hàng
+```mermaid
+flowchart LR
+    Catalog[Chọn hoa] --> Cart[Giỏ hàng]
+    Cart --> Quote[C# báo giá]
+    Quote --> Checkout[Xác nhận và giữ kho trong transaction]
+    Checkout --> Pay[COD hoặc VNPay]
+    Pay --> Track[Theo dõi đơn]
+```
 
-![Vòng đời đơn hàng](https://raw.githubusercontent.com/Longg5048/flower.com/main/docs/wiki/vong-doi-don.png)
+## 📦 Vòng đời đơn hàng
 
->  **Thời gian giữ hàng khi chưa thanh toán:** QR 30 phút · VNPay 15 phút · COD 24 giờ. Quá hạn, hàng tự trả lại kho.
+```mermaid
+stateDiagram-v2
+    [*] --> Pending
+    Pending --> Preparing
+    Preparing --> Shipping
+    Shipping --> Delivered
+    Pending --> Cancelled
+    Preparing --> Cancelled
+    Shipping --> Cancelled
+    Delivered --> Cancelled: theo quy tắc hủy và hoàn kho
+    Cancelled --> Pending: phục hồi phải kiểm tra kho và payment
+    state "Chờ xác nhận" as Pending
+    state "Đang chuẩn bị" as Preparing
+    state "Đang giao" as Shipping
+    state "Đã giao" as Delivered
+    state "Đã hủy" as Cancelled
+```
 
-##  Phạm vi
+Sơ đồ là trạng thái chuẩn; quyền chuyển, điều kiện thanh toán và reserved/sold/released
+được kiểm tra riêng trong API/Rules, không phải mọi caller đều thực hiện được mọi cạnh.
+
+> ⏱️ **Thời gian giữ hàng khi chưa thanh toán:** VNPay 15 phút · COD 30 phút. Quá hạn, hàng tự trả lại kho.
+
+## 🧭 Phạm vi
 
 | Hạng mục | Nội dung |
 | --- | --- |
@@ -57,10 +94,15 @@ FlowerFlow giúp khách hàng **tìm, chọn và đặt hoa trong vài phút**, 
 | **Quản trị** | Sản phẩm, tồn kho, danh mục, ưu đãi, khu vực giao, đơn hàng, doanh thu, người dùng |
 | **Ngoài phạm vi** | Nhiều chi nhánh, ứng dụng di động riêng, thanh toán thẻ tín dụng trực tiếp |
 
-##  Tài liệu liên quan
+## 📚 Tài liệu liên quan
 
 | Trang | Nội dung |
 | --- | --- |
-|  [Yêu cầu chức năng](Functional-Requirements) | Danh sách chức năng cho khách hàng và quản trị |
-|  [Yêu cầu phi chức năng](Non‐Functional-Requirements) | Hiệu năng, bảo mật, sao lưu, kiểm thử |
-|  [Kiến trúc phần mềm](Software-Architecture-Document) | Thành phần hệ thống, dữ liệu, triển khai |
+| 📋 [Yêu cầu chức năng](Functional-Requirements) | Danh sách chức năng cho khách hàng và quản trị |
+| ⚡ [Yêu cầu phi chức năng](Non‐Functional-Requirements) | Hiệu năng, bảo mật, sao lưu, kiểm thử |
+| 🏛️ [Kiến trúc phần mềm](Software-Architecture-Document) | Thành phần hệ thống, dữ liệu, triển khai |
+| 🗄️ [Mô hình dữ liệu](Data-Model) | Firestore hiện tại và ranh giới với SQL đề xuất |
+| 🔗 [Ma trận truy vết](Traceability-Matrix) | Mỗi yêu cầu nối tới issue, Pull Request và test |
+| 🗂️ [Project charter](https://github.com/Longg5048/flower.com/blob/main/docs/product/PROJECT-CHARTER.md) | Mục tiêu, phạm vi, phân công, Definition of Done, rủi ro |
+| 👥 [Persona](https://github.com/Longg5048/flower.com/blob/main/docs/product/PERSONAS.md) | Persona hiện là giả định, chưa được xác minh bằng nghiên cứu thật |
+| 🔎 [Kế hoạch nghiên cứu người dùng](https://github.com/Longg5048/flower.com/blob/main/docs/product/USER-RESEARCH-PLAN.md) | Cách thực hiện phỏng vấn và usability test; chưa có kết quả nghiên cứu |
